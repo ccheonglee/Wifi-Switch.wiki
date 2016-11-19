@@ -37,9 +37,13 @@ Define your home wireless router SSID and password to enable ESP8266 to connect 
 
 ## Raspberry pi 2:
 Update your jave version as in java version.png
+
 Install openhab : http://docs.openhab.org/installation/rasppi.html
+
 Install mosquitto as mqtt broker.
-remove original configuration folder in openhab which is in /etc/share/openhab
+
+remove original configuration folder in openhab which is in /etc/share/openhab.
+
 replace it with the one provided.
 
 **Several thing need to be changes:**
